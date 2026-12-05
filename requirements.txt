@@ -1,0 +1,58 @@
+dotenv
+langchain-google-genai # gemini-3.8-flash For Google
+
+langchain-core
+langchain-ollama  # qwen2.5:3b Direct Downloaded in device no API Transfer
+## For Ollama Embeddings , nomic-embed-text
+langchain
+langchain-classic # Only for Structured Output Parser
+
+langchain-groq  ## Different LLM models  ## openai/gpt-oss-120b
+
+##GLM  (Z LLM)
+
+langchain-openai ## (Use Using that)
+
+##GLM-4.7-Flash
+##GLM-4.5-Flash
+##GLM-4.6V-Flash
+
+langchain-community  ## For Document Loaders specifically
+
+# Cohere
+langchain-cohere ## command-a-plus-05-2026
+
+# OpenRouter and other OpenAI-compatible endpoints
+langchain-openai  ## liquid/lfm-3-1.7b:free
+
+
+## base_url="https://openrouter.ai/api/v1"(for nvidia)
+
+# NVIDIA native integration
+langchain-nvidia-ai-endpoints  ## nvidia/nemotron-3.5-lightning-30b-a3b
+
+
+# PDF Loading Dependency
+pypdf
+
+# DOCX Loading Dependency
+docx2txt
+
+# WebBaseLoader Dependencies
+beautifulsoup4
+requests
+
+## Only for semantic Text splitter
+
+langchain-experimental
+
+## For Vectorstore if chromadb then,
+langchain-chroma
+chromadb
+
+## For FAISS
+faiss-cpu
+
+## Youtube Transcript Loader
+youtube-transcript-api
+pytube
